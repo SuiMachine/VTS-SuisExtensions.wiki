@@ -1,5 +1,5 @@
-Welcome to the VTS-SuisApiExtension wiki!
+Welcome to the VTS-SuisExtensions wiki!
 
 This project I (Sui) have created seeing limitations of VTube Studio and being frustrated with a slow paced on the applications development. What it is a BepInEx and HarmonyX based hook that uses known Unity tricks to detour the code of original application in order to make it perform additional actions without modifying the VTS' libraries.
 
-However, even though I wrote it for myself initially, it can be used by other people. This is why this wiki exists - the pages of Wiki should provide additional information on how you can use this extension in your own applications.
+The initial version was written to support only singular DLL that would have anything inside, but with my ambitions growing, it was eventually reworked to have a simple Unity project that allows testing basic behaviour on components and hollowed out libraries that can be referenced by Unity in order for them to have proper functionality after they get compiled and dropped into an appropriate directory in VTS folder. Safe to say, if you have an idea that works in Unity that can interact with VTube Studio - this project can probably save you some time with developing things from scratch.
